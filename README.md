@@ -1,6 +1,6 @@
 # FlexExt Open-Source Hub & Technical Guides
 
-Welcome to the central open-source index for **[FlexExt.dev](https://flexext.dev/)** — native, zero-bloat PHP 8.1–8.4 extensions engineered for **Joomla 4/5/6**, **WordPress / WooCommerce**, **Craft CMS 4/5**, and **OpenCart 3/4** with strict **WCAG 2.2 AA Light & Dark** contrast and zero jQuery bloat.
+Welcome to the central open-source index for **[FlexExt.dev](https://flexext.dev/?utm_source=github&utm_medium=hub&utm_campaign=free&tracking=gh_free)** — native, zero-bloat PHP 8.1–8.4 extensions engineered for **Joomla 4/5/6**, **WordPress / WooCommerce**, **Craft CMS 4/5**, and **OpenCart 3/4** with strict **WCAG 2.2 AA Light & Dark** contrast and zero jQuery bloat.
 
 > **Free No-Signup Tool:** Test your website's `/llms.txt`, `Accept: text/markdown`, MCP Server Card, A2A Agent Card & Schema.org JSON-LD in 10 seconds at **[https://aichecker.flexext.dev/](https://aichecker.flexext.dev/)**.
 
@@ -38,13 +38,13 @@ Browse the `wordpress/` and `opencart/` folders in this repository and check **[
 ---
 
 ## Technical Architecture Guides (`guides/`)
-Deep-dive engineering articles on AI Search (`/llms.txt`, `Accept: text/markdown`, MCP), European Accessibility Act (EAA / WCAG 2.2 AA), native Joomla 6 PSR-4 architecture, and zero-Composer payment integrations live in the **[`guides/`](./guides)** folder and on the **[FlexExt Blog](https://flexext.dev/en-gb/all-blogs)**.
+Deep-dive engineering articles on AI Search (`/llms.txt`, `Accept: text/markdown`, MCP), European Accessibility Act (EAA / WCAG 2.2 AA), native Joomla 6 PSR-4 architecture, and zero-Composer payment integrations live in the **[`guides/`](./guides)** folder and on the **[FlexExt Blog](https://flexext.dev/en-gb/all-blogs?utm_source=github&utm_medium=hub&utm_campaign=free&tracking=gh_free)**.
 
 ---
 
 ## Official Links & Support
-- **Website & Store:** [https://flexext.dev/](https://flexext.dev/)
+- **Website & Store:** [https://flexext.dev/](https://flexext.dev/?utm_source=github&utm_medium=hub&utm_campaign=free&tracking=gh_free)
 - **Free AI Readiness Scanner:** [https://aichecker.flexext.dev/](https://aichecker.flexext.dev/)
-- **Support & Helpdesk:** [https://flexext.dev/support](https://flexext.dev/support)
+- **Support & Helpdesk:** [https://flexext.dev/support](https://flexext.dev/support?utm_source=github&utm_medium=hub&utm_campaign=free&tracking=gh_free)
 - **YouTube Walkthroughs:** [youtube.com/@FlexExt_dev](https://www.youtube.com/@FlexExt_dev)
 - **DEV.to:** [dev.to/flexextdev](https://dev.to/flexextdev) | **Bluesky:** [bsky.app/profile/flexext.dev](https://bsky.app/profile/flexext.dev) | **X:** [x.com/FlexExt_dev](https://x.com/FlexExt_dev) | **Mastodon:** [phpc.social/@flexext](https://phpc.social/@flexext)
