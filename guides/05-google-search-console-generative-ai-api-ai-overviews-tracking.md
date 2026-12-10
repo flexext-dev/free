@@ -1,10 +1,10 @@
 # We Queried Google's New Search Console Generative AI API (scope: generativeAi) on Two Live Stores - Here Is What We Found
 
-> Hands-on benchmark of Google's Dec 2026 Search Console Generative AI API (scope=generativeAi) & Platform Properties: real AI Overviews vs organic CTR, duplicate URL traps, and native OpenCart tracking.
+> Hands-on benchmark of Google's Dec 2026 Search Console Generative AI API (scope=generativeAi) & Platform Properties: real AI Overviews vs organic CTR, duplicate URL traps, and native OpenCart 4/3 & Joomla 6/5/4 tracking.
 
 On **December 9, 2026**, Google officially opened programmatic API access to **Generative AI performance data** (AI Overviews and AI Mode in Search & Discover) and **Platform Properties** (`sc-creator-profile:` for YouTube, X, Instagram, and TikTok) inside the Google Search Console API.
 
-For the first time, developers and e-commerce store owners do not have to guess how much traffic Google AI Overviews and AI Mode actually drive - or which landing pages appear in AI citations with zero clicks.
+For the first time, developers, CMS site builders, and e-commerce store owners do not have to guess how much traffic Google AI Overviews and AI Mode actually drive - or which landing pages appear in AI citations with zero clicks.
 
 ## What Changed in the Search Analytics API (`scope: "generativeAi"`)
 
@@ -36,8 +36,13 @@ Within 24 hours of Google's release, we queried the new endpoint across `flexext
 
 ## Tracking Platform Properties (`sc-creator-profile:`)
 
-`GET https://searchconsole.googleapis.com/webmasters/v3/sites` now also returns verified creator **Platform Properties** with a `platformProperty` object (platform name + handle for YouTube, X, Instagram, TikTok). Passing that `sc-creator-profile:` URI into `searchAnalytics/query` lets you track product walkthrough videos alongside your storefront in one dashboard.
+`GET https://searchconsole.googleapis.com/webmasters/v3/sites` now also returns verified creator **Platform Properties** with a `platformProperty` object (platform name + handle for YouTube, X, Instagram, TikTok). Passing that `sc-creator-profile:` URI into `searchAnalytics/query` lets you track product walkthrough videos alongside your website or storefront in one dashboard.
 
-## Native Support in OpenCart 4 & 3
+## Native Support in OpenCart 4/3 & Joomla 6/5/4
 
-We shipped live `scope: "generativeAi"` and Platform Properties support directly into **[Complete SEO, AI Search & Agent Readiness Suite for OpenCart 4 & 3](https://flexext.dev/en-gb/product/complete-seo-intelligence-suite-for-opencart)** (`v3.17.0` OC4 / `v3.17.2` OC3) - plus you can benchmark any website's 6-pillar AI Readiness free at **[aichecker.flexext.dev](https://aichecker.flexext.dev/)**.
+We shipped live, zero-dependency `scope: "generativeAi"` and creator Platform Properties support directly into both our OpenCart and Joomla AI SEO extensions:
+
+- **OpenCart 4 & 3:** **[Complete SEO, AI Search & Agent Readiness Suite for OpenCart 4 & 3](https://flexext.dev/en-gb/product/complete-seo-intelligence-suite-for-opencart)** (`v3.17.0` OC4 / `v3.17.2` OC3, live demo at [oc4-demo.flexext.dev](https://oc4-demo.flexext.dev/)) - 1-click Search Scope switcher, AI Share of Clicks & CTR Lift KPIs, `/llms.txt`, `Accept: text/markdown`, and 18 `.well-known` manifests.
+- **Joomla 6, 5 & 4:** **[System - FlexExt AI SEO Readiness Pro for Joomla 6, 5 & 4](https://flexext.dev/en-gb/product/flexext-ai-seo-agent-readiness-joomla)** (`v1.1.0`, live demo at [j6-demo.flexext.dev](https://j6-demo.flexext.dev/)) - pure-PHP RS256 Service Account client with a dedicated *Google AI Overviews (GSC)* dashboard tab (7/28/90-day windows, Web & Discover surfaces, `sc-creator-profile:` discovery), zero jQuery, zero Backward Compatibility plugin, plus `/llms.txt`, `Accept: text/markdown`, MCP Server Card, and A2A Agent Card.
+
+You can also benchmark any website's 6-pillar AI Readiness free at **[aichecker.flexext.dev](https://aichecker.flexext.dev/)**.
